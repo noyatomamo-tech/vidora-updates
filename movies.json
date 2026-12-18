@@ -1,0 +1,2133 @@
+{
+    "schema": 1,
+    "version": 14,
+    "sites": [
+        {
+            "name": "Shemaroo Movies",
+            "url": "https://m.youtube.com/@ShemarooMovies"
+        },
+        {
+            "name": "Goldmines",
+            "url": "https://m.youtube.com/@GoldminesTelefilms"
+        },
+        {
+            "name": "Rajshri",
+            "url": "https://m.youtube.com/@rajshri"
+        },
+        {
+            "name": "Ultra Movie Parlour",
+            "url": "https://m.youtube.com/@UltraMovieParlour"
+        },
+        {
+            "name": "Goldmines Bollywood",
+            "url": "https://m.youtube.com/@GoldminesBollywood"
+        },
+        {
+            "name": "NH Studioz",
+            "url": "https://m.youtube.com/@NHStudioz"
+        },
+        {
+            "name": "B4U Movies",
+            "url": "https://m.youtube.com/@B4UMovies"
+        },
+        {
+            "name": "Wamindia Movies",
+            "url": "https://m.youtube.com/@WAMIndiaMovies"
+        },
+        {
+            "name": "Ultra Bollywood",
+            "url": "https://m.youtube.com/@UltraBollywood"
+        },
+        {
+            "name": "Pen Movies",
+            "url": "https://m.youtube.com/@PenMovies"
+        },
+        {
+            "name": "Venus Movies",
+            "url": "https://m.youtube.com/@Venus_Movies"
+        },
+        {
+            "name": "Goldmines Movies",
+            "url": "https://m.youtube.com/@goldmineshindi"
+        },
+        {
+            "name": "Zee Movies Hindi",
+            "url": "https://m.youtube.com/@ZeeMoviesHindi"
+        },
+        {
+            "name": "Ultra 4K Movies",
+            "url": "https://m.youtube.com/@Ultramovies4k"
+        },
+        {
+            "name": "Zee Movies Tamil",
+            "url": "https://m.youtube.com/@zeemoviestamil7051"
+        },
+        {
+            "name": "Sun NXT Free Movies",
+            "url": "https://m.youtube.com/@SunNxtFreeMovies"
+        },
+        {
+            "name": "Tips Films Telugu",
+            "url": "https://m.youtube.com/@TipsFilmsTelugu"
+        },
+        {
+            "name": "Mango Kannada",
+            "url": "https://m.youtube.com/@mangokannada"
+        },
+        {
+            "name": "Shemaroo Punjabi",
+            "url": "https://m.youtube.com/@shemaroopunjabi"
+        },
+        {
+            "name": "Ultra Gujarati",
+            "url": "https://m.youtube.com/@UltraGujarati"
+        },
+        {
+            "name": "Zee Movies Marathi",
+            "url": "https://m.youtube.com/@zeemoviesmarathi3464"
+        },
+        {
+            "name": "Bhojpuri Movies (Wave Music)",
+            "url": "https://m.youtube.com/@WaveMusicBhojpuriMovies"
+        },
+        {
+            "name": "Popcornflix",
+            "url": "https://m.youtube.com/@Popcornflix"
+        },
+        {
+            "name": "FilmRise Movies",
+            "url": "https://m.youtube.com/@FilmRiseMovies"
+        },
+        {
+            "name": "Eros Universe",
+            "url": "https://m.youtube.com/@Eros_Universe1"
+        },
+        {
+            "name": "Eros Big Picture",
+            "url": "https://m.youtube.com/@ErosUniverseBigPicture"
+        },
+        {
+            "name": "Sony MAX",
+            "url": "https://m.youtube.com/@SonyMAX"
+        },
+        {
+            "name": "Sony Pictures Action Dhamaka",
+            "url": "https://m.youtube.com/@SonyPictures-Action"
+        },
+        {
+            "name": "Vista Hindi (PictureWorks)",
+            "url": "https://m.youtube.com/@vistahindi-pictureworks"
+        },
+        {
+            "name": "Sony Pictures India",
+            "url": "https://m.youtube.com/@SonyPicturesEntertainmentIndia"
+        },
+        {
+            "name": "RKD Studios",
+            "url": "https://m.youtube.com/@rkddigital"
+        },
+        {
+            "name": "Shemaroo 4K Premium",
+            "url": "https://m.youtube.com/@Shemaroo4KPremium"
+        },
+        {
+            "name": "Goldmines Dishoom",
+            "url": "https://m.youtube.com/@GoldminesDishoom"
+        },
+        {
+            "name": "Goldmines Dhamaka",
+            "url": "https://m.youtube.com/@GoldminesKaDhamaka"
+        },
+        {
+            "name": "Ultra Marathi",
+            "url": "https://m.youtube.com/@UltraMarathi"
+        },
+        {
+            "name": "Shemaroo Gujarati",
+            "url": "https://m.youtube.com/@shemaroogujarati"
+        },
+        {
+            "name": "Volga Video",
+            "url": "https://m.youtube.com/@VolgaVideo"
+        },
+        {
+            "name": "Mango Indian Films",
+            "url": "https://m.youtube.com/@indianfilms"
+        },
+        {
+            "name": "Aditya Movies",
+            "url": "https://m.youtube.com/@adityamovies"
+        },
+        {
+            "name": "National Film Archive of India",
+            "url": "https://m.youtube.com/@nationalfilmarchiveofindia3772"
+        },
+        {
+            "name": "Blender Studio",
+            "url": "https://m.youtube.com/@BlenderStudio"
+        },
+        {
+            "name": "WAVES",
+            "url": "https://www.wavespb.com"
+        },
+        {
+            "name": "Internet Archive",
+            "url": "https://archive.org/details/feature_films"
+        },
+        {
+            "name": "Dailymotion",
+            "url": "https://www.dailymotion.com"
+        },
+        {
+            "name": "Taarak Mehta Ka Ooltah Chashmah",
+            "url": "https://m.youtube.com/@TaarakMehtaKaOoltahChashmah",
+            "show": true
+        },
+        {
+            "name": "LIV Comedy",
+            "url": "https://m.youtube.com/@LIVComedy",
+            "show": true
+        },
+        {
+            "name": "SET India",
+            "url": "https://m.youtube.com/@SETIndia",
+            "show": true
+        },
+        {
+            "name": "Ultra TV Series",
+            "url": "https://m.youtube.com/@UltraTVseries",
+            "show": true
+        },
+        {
+            "name": "Sony SAB",
+            "url": "https://m.youtube.com/@SonySAB",
+            "show": true
+        },
+        {
+            "name": "Zee TV",
+            "url": "https://m.youtube.com/@zeetv",
+            "show": true
+        },
+        {
+            "name": "Prasar Bharati Archives",
+            "url": "https://m.youtube.com/@DDARCHIVES",
+            "show": true
+        },
+        {
+            "name": "Dangal TV",
+            "url": "https://m.youtube.com/@DangalTVChannel",
+            "show": true
+        },
+        {
+            "name": "Shemaroo TV",
+            "url": "https://m.youtube.com/@shemarootv",
+            "show": true
+        },
+        {
+            "name": "Green Gold TV",
+            "url": "https://m.youtube.com/@greengoldtv",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Cartoon Network India",
+            "url": "https://m.youtube.com/@cnindia",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Pogo",
+            "url": "https://m.youtube.com/@PogoChannel",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Ben 10",
+            "url": "https://m.youtube.com/@Ben10HindiOfficial",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Shaktimaan",
+            "url": "https://m.youtube.com/@BheeshmInternational",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Popeye",
+            "url": "https://m.youtube.com/@PopeyeAndFriendsOfficial",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Powerpuff Girls",
+            "url": "https://m.youtube.com/@ThePowerpuffGirls",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Courage the Cowardly Dog",
+            "url": "https://m.youtube.com/@Official_CourageTheCowardlyDog",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Dexter's Laboratory",
+            "url": "https://m.youtube.com/@Official_DextersLaboratory",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Beyblade",
+            "url": "https://m.youtube.com/@BeybladeOfficial",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Chacha Chaudhary",
+            "url": "https://m.youtube.com/@ChachaChaudharyOfficialChannel",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Woody Woodpecker",
+            "url": "https://m.youtube.com/@WoodyWoodpecker",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Pingu",
+            "url": "https://m.youtube.com/@Pingu",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Noddy",
+            "url": "https://m.youtube.com/@Noddy",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Thomas & Friends",
+            "url": "https://m.youtube.com/@thomasandfriends",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Green Gold Kids",
+            "url": "https://m.youtube.com/@GreenGoldKids",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Kalia Ustaad",
+            "url": "https://m.youtube.com/@KaliaUstaad",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Chutki",
+            "url": "https://m.youtube.com/@Chutki",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "WowKidz (Vir, Motu Patlu ...)",
+            "url": "https://m.youtube.com/@WowKidzOfficialTV",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Motu Patlu (Sonic Gang)",
+            "url": "https://m.youtube.com/@MotuPatlu_SonicGang",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Boonie Bears (Kiddo Toons)",
+            "url": "https://m.youtube.com/@KiddoToonsHindi",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Miraculous (Hindi)",
+            "url": "https://m.youtube.com/@MIRACULOUS_Hindi",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Slugterra (Hindi)",
+            "url": "https://m.youtube.com/@SlugterraHindi",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Oddbods (Hindi)",
+            "url": "https://m.youtube.com/@OddbodsOfficialHindi-ComedyCar",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "PunToon Kids",
+            "url": "https://m.youtube.com/@PunToonKids-Hindi-r9j",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Masha and the Bear (Hindi)",
+            "url": "https://m.youtube.com/@MashaBearHINDI",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Peppa Pig (Hindi)",
+            "url": "https://m.youtube.com/@PeppaPigHindiOfficial",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Ninja Hattori (Hindi)",
+            "url": "https://m.youtube.com/@Ninja_Hattori_SonicGang",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Pokémon (Hindi)",
+            "url": "https://m.youtube.com/@PokemonAsiaHindiOfficial",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Honey Bunny (Sony YAY!)",
+            "url": "https://m.youtube.com/@SonyYAY",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Magic of Rudra",
+            "url": "https://m.youtube.com/@MagicofRudra",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Shaun the Sheep",
+            "url": "https://m.youtube.com/@ShauntheSheepOfficial",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "TaDaBoom Hindi",
+            "url": "https://m.youtube.com/@TaDaBoomHINDI",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Shemaroo Kids",
+            "url": "https://m.youtube.com/@shemarookids",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Rajshri Kids",
+            "url": "https://m.youtube.com/@rajshrikids",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "ChuChu TV Hindi",
+            "url": "https://m.youtube.com/@ChuChuTVHindi",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Motu Patlu",
+            "url": "https://m.youtube.com/@MotuPatluTV",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Oggy Hindi",
+            "url": "https://m.youtube.com/@OggyHindi",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Mighty Raju",
+            "url": "https://m.youtube.com/@MightyRaju",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Pakdam Pakdai",
+            "url": "https://m.youtube.com/@PakdamPakdai-SonicGang",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Kicko & Super Speedo",
+            "url": "https://m.youtube.com/@AdventuresofKickoSuperSpeedo",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Little Singham (Big Animation)",
+            "url": "https://m.youtube.com/@Biganimation",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Lamput",
+            "url": "https://m.youtube.com/@Lamput_Official",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Tom & Jerry (WB Kids)",
+            "url": "https://m.youtube.com/@WBKids",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Mr Bean",
+            "url": "https://m.youtube.com/@MrBean",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "TVF",
+            "url": "https://m.youtube.com/@TheViralFever",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "Girliyapa",
+            "url": "https://m.youtube.com/@Girliyapa",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "The Timeliners",
+            "url": "https://m.youtube.com/@TheTimeliners",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "FilterCopy",
+            "url": "https://m.youtube.com/@FilterCopy",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "MX Player (Prime Video)",
+            "url": "https://m.youtube.com/@MXbyPrimeVideo",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "Dice Media",
+            "url": "https://m.youtube.com/@DiceMediaIndia",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "The Screen Patti",
+            "url": "https://m.youtube.com/@TheScreenPatti",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "Alright!",
+            "url": "https://m.youtube.com/@alrightsquad",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "Hasley India",
+            "url": "https://m.youtube.com/@HasleyIndiachannel",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "Take A Break",
+            "url": "https://m.youtube.com/@TakeABreakOfficial",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "Sony LIV",
+            "url": "https://m.youtube.com/@SonyLIV",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "STAGE Haryanvi",
+            "url": "https://m.youtube.com/@HaryanviSTAGEApp",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "Round2hell",
+            "url": "https://m.youtube.com/@Round2hell",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "Harsh Beniwal",
+            "url": "https://m.youtube.com/@TheHarshBeniwal",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "Swagger Sharma",
+            "url": "https://m.youtube.com/@SwaggerSharma",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "VKTech Tv (Unboxing)",
+            "url": "https://m.youtube.com/@vktechtv",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "MX Player",
+            "url": "https://www.mxplayer.in",
+            "show": true,
+            "web": true
+        }
+    ],
+    "sources": [
+        {
+            "name": "Shemaroo Movies",
+            "listUrl": "https://www.youtube.com/@ShemarooMovies/videos",
+            "channel": "ShemarooMovies",
+            "minSeconds": 3600
+        },
+        {
+            "name": "Goldmines",
+            "listUrl": "https://www.youtube.com/@GoldminesTelefilms/videos",
+            "channel": "GoldminesTelefilms",
+            "minSeconds": 3600
+        },
+        {
+            "name": "Rajshri",
+            "listUrl": "https://www.youtube.com/@rajshri/videos",
+            "channel": "rajshri",
+            "minSeconds": 3600
+        },
+        {
+            "name": "Ultra Movie Parlour",
+            "listUrl": "https://www.youtube.com/@UltraMovieParlour/videos",
+            "channel": "UltraMovieParlour",
+            "minSeconds": 3600
+        },
+        {
+            "name": "Goldmines Bollywood",
+            "listUrl": "https://www.youtube.com/@GoldminesBollywood/videos",
+            "channel": "GoldminesBollywood",
+            "minSeconds": 3600
+        },
+        {
+            "name": "NH Studioz",
+            "listUrl": "https://www.youtube.com/@NHStudioz/videos",
+            "channel": "NHStudioz",
+            "minSeconds": 3600
+        },
+        {
+            "name": "B4U Movies",
+            "listUrl": "https://www.youtube.com/@B4UMovies/videos",
+            "channel": "B4UMovies",
+            "minSeconds": 3600
+        },
+        {
+            "name": "Wamindia Movies",
+            "listUrl": "https://www.youtube.com/@WAMIndiaMovies/videos",
+            "channel": "WAMIndiaMovies",
+            "minSeconds": 3600
+        },
+        {
+            "name": "Ultra Bollywood",
+            "listUrl": "https://www.youtube.com/@UltraBollywood/videos",
+            "channel": "UltraBollywood",
+            "minSeconds": 3600
+        },
+        {
+            "name": "Pen Movies",
+            "listUrl": "https://www.youtube.com/@PenMovies/videos",
+            "channel": "PenMovies",
+            "minSeconds": 3600,
+            "size": 100
+        },
+        {
+            "name": "Venus Movies",
+            "listUrl": "https://www.youtube.com/@Venus_Movies/videos",
+            "channel": "Venus_Movies",
+            "minSeconds": 3600,
+            "size": 100
+        },
+        {
+            "name": "Goldmines Movies",
+            "listUrl": "https://www.youtube.com/@goldmineshindi/videos",
+            "channel": "goldmineshindi",
+            "minSeconds": 3600,
+            "size": 100
+        },
+        {
+            "name": "Zee Movies Hindi",
+            "listUrl": "https://www.youtube.com/@ZeeMoviesHindi/videos",
+            "channel": "ZeeMoviesHindi",
+            "minSeconds": 3600,
+            "size": 100
+        },
+        {
+            "name": "Ultra 4K Movies",
+            "listUrl": "https://www.youtube.com/@Ultramovies4k/videos",
+            "channel": "Ultramovies4k",
+            "minSeconds": 3600,
+            "size": 100
+        },
+        {
+            "name": "Zee Movies Tamil",
+            "listUrl": "https://www.youtube.com/@zeemoviestamil7051/videos",
+            "channel": "zeemoviestamil7051",
+            "minSeconds": 3600,
+            "size": 100,
+            "lang": "ta"
+        },
+        {
+            "name": "Sun NXT Free Movies",
+            "listUrl": "https://www.youtube.com/@SunNxtFreeMovies/videos",
+            "channel": "SunNxtFreeMovies",
+            "minSeconds": 3600,
+            "size": 100,
+            "lang": "ta"
+        },
+        {
+            "name": "Tips Films Telugu",
+            "listUrl": "https://www.youtube.com/@TipsFilmsTelugu/videos",
+            "channel": "TipsFilmsTelugu",
+            "minSeconds": 3600,
+            "size": 100,
+            "lang": "te"
+        },
+        {
+            "name": "Mango Kannada",
+            "listUrl": "https://www.youtube.com/@mangokannada/videos",
+            "channel": "mangokannada",
+            "minSeconds": 3600,
+            "size": 100,
+            "lang": "kn"
+        },
+        {
+            "name": "Shemaroo Punjabi",
+            "listUrl": "https://www.youtube.com/@shemaroopunjabi/videos",
+            "channel": "shemaroopunjabi",
+            "minSeconds": 3600,
+            "size": 100,
+            "lang": "pa"
+        },
+        {
+            "name": "Ultra Gujarati",
+            "listUrl": "https://www.youtube.com/@UltraGujarati/videos",
+            "channel": "UltraGujarati",
+            "minSeconds": 3600,
+            "size": 100,
+            "lang": "gu"
+        },
+        {
+            "name": "Zee Movies Marathi",
+            "listUrl": "https://www.youtube.com/@zeemoviesmarathi3464/videos",
+            "channel": "zeemoviesmarathi3464",
+            "minSeconds": 3600,
+            "size": 100,
+            "lang": "mr"
+        },
+        {
+            "name": "Bhojpuri Movies (Wave Music)",
+            "listUrl": "https://www.youtube.com/@WaveMusicBhojpuriMovies/videos",
+            "channel": "WaveMusicBhojpuriMovies",
+            "minSeconds": 3600,
+            "size": 100,
+            "lang": "bh"
+        },
+        {
+            "name": "Popcornflix",
+            "listUrl": "https://www.youtube.com/@Popcornflix/videos",
+            "channel": "Popcornflix",
+            "minSeconds": 3600,
+            "size": 100,
+            "lang": "en"
+        },
+        {
+            "name": "FilmRise Movies",
+            "listUrl": "https://www.youtube.com/@FilmRiseMovies/videos",
+            "channel": "FilmRiseMovies",
+            "minSeconds": 3600,
+            "size": 100,
+            "lang": "en"
+        },
+        {
+            "name": "Eros Universe",
+            "listUrl": "https://www.youtube.com/@Eros_Universe1/videos",
+            "channel": "Eros_Universe1",
+            "minSeconds": 3600,
+            "size": 100
+        },
+        {
+            "name": "Eros Big Picture",
+            "listUrl": "https://www.youtube.com/@ErosUniverseBigPicture/videos",
+            "channel": "ErosUniverseBigPicture",
+            "minSeconds": 3600,
+            "size": 100
+        },
+        {
+            "name": "Sony MAX",
+            "listUrl": "https://www.youtube.com/@SonyMAX/videos",
+            "channel": "SonyMAX",
+            "minSeconds": 3600,
+            "size": 100
+        },
+        {
+            "name": "Sony Pictures Action Dhamaka",
+            "listUrl": "https://www.youtube.com/@SonyPictures-Action/videos",
+            "channel": "SonyPictures-Action",
+            "minSeconds": 3600,
+            "size": 100
+        },
+        {
+            "name": "Vista Hindi (PictureWorks)",
+            "listUrl": "https://www.youtube.com/@vistahindi-pictureworks/videos",
+            "channel": "vistahindi-pictureworks",
+            "minSeconds": 3600,
+            "size": 100
+        },
+        {
+            "name": "Sony Pictures India",
+            "listUrl": "https://www.youtube.com/@SonyPicturesEntertainmentIndia/videos",
+            "channel": "SonyPicturesEntertainmentIndia",
+            "minSeconds": 3600,
+            "size": 100,
+            "lang": "en"
+        },
+        {
+            "name": "RKD Studios",
+            "listUrl": "https://www.youtube.com/@rkddigital/videos",
+            "channel": "rkddigital",
+            "minSeconds": 3600,
+            "size": 100
+        },
+        {
+            "name": "Shemaroo 4K Premium",
+            "listUrl": "https://www.youtube.com/@Shemaroo4KPremium/videos",
+            "channel": "Shemaroo4KPremium",
+            "minSeconds": 3600,
+            "size": 100
+        },
+        {
+            "name": "Goldmines Dishoom",
+            "listUrl": "https://www.youtube.com/@GoldminesDishoom/videos",
+            "channel": "GoldminesDishoom",
+            "minSeconds": 3600,
+            "size": 150
+        },
+        {
+            "name": "Goldmines Dhamaka",
+            "listUrl": "https://www.youtube.com/@GoldminesKaDhamaka/videos",
+            "channel": "GoldminesKaDhamaka",
+            "minSeconds": 3600,
+            "size": 150
+        },
+        {
+            "name": "Ultra Marathi",
+            "listUrl": "https://www.youtube.com/@UltraMarathi/videos",
+            "channel": "UltraMarathi",
+            "minSeconds": 3600,
+            "size": 200,
+            "lang": "mr"
+        },
+        {
+            "name": "Shemaroo Gujarati",
+            "listUrl": "https://www.youtube.com/@shemaroogujarati/videos",
+            "channel": "shemaroogujarati",
+            "minSeconds": 3600,
+            "size": 200,
+            "lang": "gu"
+        },
+        {
+            "name": "Volga Video",
+            "listUrl": "https://www.youtube.com/@VolgaVideo/videos",
+            "channel": "VolgaVideo",
+            "minSeconds": 3600,
+            "size": 200,
+            "lang": "te"
+        },
+        {
+            "name": "Mango Indian Films",
+            "listUrl": "https://www.youtube.com/@indianfilms/videos",
+            "channel": "indianfilms",
+            "minSeconds": 3600,
+            "size": 300
+        },
+        {
+            "name": "Aditya Movies",
+            "listUrl": "https://www.youtube.com/@adityamovies/search?query=Hindi+Dubbed+Full+Movie",
+            "channel": "adityamovies",
+            "minSeconds": 3600,
+            "size": 300,
+            "titleHas": "Full Movie"
+        },
+        {
+            "name": "National Film Archive of India",
+            "listUrl": "https://www.youtube.com/@nationalfilmarchiveofindia3772/videos",
+            "channel": "nationalfilmarchiveofindia3772",
+            "minSeconds": 3600,
+            "size": 300
+        },
+        {
+            "name": "Blender Studio",
+            "listUrl": "https://www.youtube.com/playlist?list=PLav47HAVZMjnTFVZL-aImCQIC0uLZtNCz",
+            "minSeconds": 140,
+            "downloadOk": true,
+            "lang": "en"
+        },
+        {
+            "name": "Internet Archive",
+            "listUrl": "https://archive.org/advancedsearch.php?q=collection:feature_films+AND+mediatype:movies+AND+licenseurl:*publicdomain*&fl[]=identifier&fl[]=title&fl[]=downloads&fl[]=runtime&fl[]=publicdate&fl[]=subject&sort[]=downloads+desc&rows=80&output=json",
+            "minSeconds": 2700,
+            "kind": "ARCHIVE",
+            "downloadOk": true,
+            "lang": "en"
+        },
+        {
+            "name": "Taarak Mehta Ka Ooltah Chashmah",
+            "listUrl": "https://www.youtube.com/playlist?list=UULPnSFZ-olBoLGLRUS_3RI2Aw",
+            "channel": "TaarakMehtaKaOoltahChashmah",
+            "minSeconds": 720,
+            "show": true,
+            "size": 100,
+            "also": [
+                {
+                    "url": "https://www.youtube.com/@TaarakMehtaKaOoltahChashmah/search?query=SE+01+EP",
+                    "count": 700
+                },
+                {
+                    "url": "https://www.youtube.com/@TaarakMehtaKaOoltahChashmah/search?query=SE+02+EP",
+                    "count": 700
+                }
+            ],
+            "maxEpisode": 2900,
+            "bundle": "taarak_old",
+            "group": "comedy"
+        },
+        {
+            "name": "LIV Comedy",
+            "listUrl": "https://www.youtube.com/@LIVComedy/videos",
+            "channel": "LIVComedy",
+            "minSeconds": 900,
+            "show": true
+        },
+        {
+            "name": "SET India",
+            "listUrl": "https://www.youtube.com/@SETIndia/videos",
+            "channel": "SETIndia",
+            "minSeconds": 900,
+            "show": true
+        },
+        {
+            "name": "Ultra TV Series",
+            "listUrl": "https://www.youtube.com/@UltraTVseries/videos",
+            "channel": "UltraTVseries",
+            "minSeconds": 900,
+            "show": true
+        },
+        {
+            "name": "Sony SAB",
+            "listUrl": "https://www.youtube.com/@SonySAB/videos",
+            "channel": "SonySAB",
+            "minSeconds": 900,
+            "show": true
+        },
+        {
+            "name": "Zee TV",
+            "listUrl": "https://www.youtube.com/@zeetv/videos",
+            "channel": "zeetv",
+            "minSeconds": 900,
+            "show": true
+        },
+        {
+            "name": "Green Gold TV",
+            "listUrl": "https://www.youtube.com/@greengoldtv/videos",
+            "channel": "greengoldtv",
+            "minSeconds": 900,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Prasar Bharati Archives",
+            "listUrl": "https://www.youtube.com/@DDARCHIVES/videos",
+            "channel": "DDARCHIVES",
+            "minSeconds": 900,
+            "show": true,
+            "size": 100
+        },
+        {
+            "name": "Dangal TV",
+            "listUrl": "https://www.youtube.com/@DangalTVChannel/videos",
+            "channel": "DangalTVChannel",
+            "minSeconds": 900,
+            "show": true,
+            "size": 100
+        },
+        {
+            "name": "Shemaroo TV",
+            "listUrl": "https://www.youtube.com/@shemarootv/videos",
+            "channel": "shemarootv",
+            "minSeconds": 900,
+            "show": true,
+            "size": 100
+        },
+        {
+            "name": "Motu Patlu",
+            "listUrl": "https://www.youtube.com/@MotuPatluTV/videos",
+            "channel": "MotuPatluTV",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Oggy Hindi",
+            "listUrl": "https://www.youtube.com/@OggyHindi/videos",
+            "channel": "OggyHindi",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Mighty Raju",
+            "listUrl": "https://www.youtube.com/@MightyRaju/videos",
+            "channel": "MightyRaju",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Pakdam Pakdai",
+            "listUrl": "https://www.youtube.com/@PakdamPakdai-SonicGang/videos",
+            "channel": "PakdamPakdai-SonicGang",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Kicko & Super Speedo",
+            "listUrl": "https://www.youtube.com/@AdventuresofKickoSuperSpeedo/videos",
+            "channel": "AdventuresofKickoSuperSpeedo",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Little Singham (Big Animation)",
+            "listUrl": "https://www.youtube.com/@Biganimation/videos",
+            "channel": "Biganimation",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Lamput",
+            "listUrl": "https://www.youtube.com/@Lamput_Official/videos",
+            "channel": "Lamput_Official",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Tom & Jerry (WB Kids)",
+            "listUrl": "https://www.youtube.com/@WBKids/videos",
+            "channel": "WBKids",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Mr Bean",
+            "listUrl": "https://www.youtube.com/@MrBean/videos",
+            "channel": "MrBean",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Cartoon Network India",
+            "listUrl": "https://www.youtube.com/@cnindia/videos",
+            "channel": "cnindia",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Pogo",
+            "listUrl": "https://www.youtube.com/@PogoChannel/videos",
+            "channel": "PogoChannel",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Ben 10",
+            "listUrl": "https://www.youtube.com/playlist?list=PL6MiQrzFXWM4Hk2JCGwnnNfCmOX4AkXEh",
+            "channel": "Ben10",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "also": [
+                {
+                    "url": "https://www.youtube.com/@Ben10/videos",
+                    "count": 100
+                }
+            ],
+            "kids": true
+        },
+        {
+            "name": "Shaktimaan",
+            "listUrl": "https://www.youtube.com/@BheeshmInternational/search?query=Shaktimaan+Episode",
+            "channel": "BheeshmInternational",
+            "minSeconds": 1200,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Popeye",
+            "listUrl": "https://www.youtube.com/@PopeyeAndFriendsOfficial/videos",
+            "channel": "PopeyeAndFriendsOfficial",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "lang": "en",
+            "kids": true
+        },
+        {
+            "name": "Powerpuff Girls",
+            "listUrl": "https://www.youtube.com/@ThePowerpuffGirls/videos",
+            "channel": "ThePowerpuffGirls",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "lang": "en",
+            "kids": true
+        },
+        {
+            "name": "Courage the Cowardly Dog",
+            "listUrl": "https://www.youtube.com/@Official_CourageTheCowardlyDog/videos",
+            "channel": "Official_CourageTheCowardlyDog",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "lang": "en",
+            "kids": true
+        },
+        {
+            "name": "Dexter's Laboratory",
+            "listUrl": "https://www.youtube.com/@Official_DextersLaboratory/videos",
+            "channel": "Official_DextersLaboratory",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "lang": "en",
+            "kids": true
+        },
+        {
+            "name": "Beyblade",
+            "listUrl": "https://www.youtube.com/@BeybladeOfficial/videos",
+            "channel": "BeybladeOfficial",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "lang": "en",
+            "kids": true
+        },
+        {
+            "name": "Chacha Chaudhary",
+            "listUrl": "https://www.youtube.com/@ChachaChaudharyOfficialChannel/videos",
+            "channel": "ChachaChaudharyOfficialChannel",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Woody Woodpecker",
+            "listUrl": "https://www.youtube.com/@WoodyWoodpecker/videos",
+            "channel": "WoodyWoodpecker",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "lang": "en",
+            "kids": true
+        },
+        {
+            "name": "Pingu",
+            "listUrl": "https://www.youtube.com/@Pingu/videos",
+            "channel": "Pingu",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "lang": "en",
+            "kids": true
+        },
+        {
+            "name": "Noddy",
+            "listUrl": "https://www.youtube.com/@Noddy/videos",
+            "channel": "Noddy",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "lang": "en",
+            "kids": true
+        },
+        {
+            "name": "Thomas & Friends",
+            "listUrl": "https://www.youtube.com/@thomasandfriends/videos",
+            "channel": "thomasandfriends",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "lang": "en",
+            "kids": true
+        },
+        {
+            "name": "Green Gold Kids",
+            "listUrl": "https://www.youtube.com/@GreenGoldKids/videos",
+            "channel": "GreenGoldKids",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Kalia Ustaad",
+            "listUrl": "https://www.youtube.com/@KaliaUstaad/videos",
+            "channel": "KaliaUstaad",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Chutki",
+            "listUrl": "https://www.youtube.com/@Chutki/videos",
+            "channel": "Chutki",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "WowKidz (Vir, Motu Patlu ...)",
+            "listUrl": "https://www.youtube.com/@WowKidzOfficialTV/videos",
+            "channel": "WowKidzOfficialTV",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Motu Patlu (Sonic Gang)",
+            "listUrl": "https://www.youtube.com/@MotuPatlu_SonicGang/videos",
+            "channel": "MotuPatlu_SonicGang",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Boonie Bears (Kiddo Toons)",
+            "listUrl": "https://www.youtube.com/@KiddoToonsHindi/videos",
+            "channel": "KiddoToonsHindi",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Miraculous (Hindi)",
+            "listUrl": "https://www.youtube.com/@MIRACULOUS_Hindi/videos",
+            "channel": "MIRACULOUS_Hindi",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Slugterra (Hindi)",
+            "listUrl": "https://www.youtube.com/@SlugterraHindi/videos",
+            "channel": "SlugterraHindi",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Oddbods (Hindi)",
+            "listUrl": "https://www.youtube.com/@OddbodsOfficialHindi-ComedyCar/videos",
+            "channel": "OddbodsOfficialHindi-ComedyCar",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "PunToon Kids",
+            "listUrl": "https://www.youtube.com/@PunToonKids-Hindi-r9j/videos",
+            "channel": "PunToonKids-Hindi-r9j",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Masha and the Bear (Hindi)",
+            "listUrl": "https://www.youtube.com/@MashaBearHINDI/videos",
+            "channel": "MashaBearHINDI",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Peppa Pig (Hindi)",
+            "listUrl": "https://www.youtube.com/@PeppaPigHindiOfficial/videos",
+            "channel": "PeppaPigHindiOfficial",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Ninja Hattori (Hindi)",
+            "listUrl": "https://www.youtube.com/@Ninja_Hattori_SonicGang/videos",
+            "channel": "Ninja_Hattori_SonicGang",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Pokémon (Hindi)",
+            "listUrl": "https://www.youtube.com/@PokemonAsiaHindiOfficial/videos",
+            "channel": "PokemonAsiaHindiOfficial",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Honey Bunny (Sony YAY!)",
+            "listUrl": "https://www.youtube.com/@SonyYAY/videos",
+            "channel": "SonyYAY",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Magic of Rudra",
+            "listUrl": "https://www.youtube.com/@MagicofRudra/videos",
+            "channel": "MagicofRudra",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Shaun the Sheep",
+            "listUrl": "https://www.youtube.com/@ShauntheSheepOfficial/videos",
+            "channel": "ShauntheSheepOfficial",
+            "minSeconds": 300,
+            "show": true,
+            "lang": "en",
+            "kids": true
+        },
+        {
+            "name": "TaDaBoom Hindi",
+            "listUrl": "https://www.youtube.com/@TaDaBoomHINDI/videos",
+            "channel": "TaDaBoomHINDI",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Shemaroo Kids",
+            "listUrl": "https://www.youtube.com/@shemarookids/videos",
+            "channel": "shemarookids",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Rajshri Kids",
+            "listUrl": "https://www.youtube.com/@rajshrikids/videos",
+            "channel": "rajshrikids",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "ChuChu TV Hindi",
+            "listUrl": "https://www.youtube.com/@ChuChuTVHindi/videos",
+            "channel": "ChuChuTVHindi",
+            "minSeconds": 300,
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "TVF",
+            "listUrl": "https://www.youtube.com/@TheViralFever/videos",
+            "channel": "TheViralFever",
+            "minSeconds": 900,
+            "show": true,
+            "size": 300,
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "Girliyapa",
+            "listUrl": "https://www.youtube.com/@Girliyapa/videos",
+            "channel": "Girliyapa",
+            "minSeconds": 900,
+            "show": true,
+            "size": 150,
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "The Timeliners",
+            "listUrl": "https://www.youtube.com/@TheTimeliners/videos",
+            "channel": "TheTimeliners",
+            "minSeconds": 900,
+            "show": true,
+            "size": 150,
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "FilterCopy",
+            "listUrl": "https://www.youtube.com/@FilterCopy/videos",
+            "channel": "FilterCopy",
+            "minSeconds": 900,
+            "show": true,
+            "size": 150,
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "MX Player (Prime Video)",
+            "listUrl": "https://www.youtube.com/@MXbyPrimeVideo/videos",
+            "channel": "MXbyPrimeVideo",
+            "minSeconds": 900,
+            "show": true,
+            "size": 400,
+            "also": [
+                {
+                    "url": "https://www.youtube.com/@MXbyPrimeVideo/search?query=Full+Episode",
+                    "count": 500
+                },
+                {
+                    "url": "https://www.youtube.com/@MXbyPrimeVideo/search?query=Season+1",
+                    "count": 300
+                },
+                {
+                    "url": "https://www.youtube.com/@MXbyPrimeVideo/search?query=Season+2",
+                    "count": 300
+                },
+                {
+                    "url": "https://www.youtube.com/@MXbyPrimeVideo/search?query=Episode+1",
+                    "count": 300
+                }
+            ],
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "Dice Media",
+            "listUrl": "https://www.youtube.com/@DiceMediaIndia/videos",
+            "channel": "DiceMediaIndia",
+            "minSeconds": 900,
+            "show": true,
+            "size": 200,
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "The Screen Patti",
+            "listUrl": "https://www.youtube.com/@TheScreenPatti/videos",
+            "channel": "TheScreenPatti",
+            "minSeconds": 900,
+            "show": true,
+            "size": 200,
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "Alright!",
+            "listUrl": "https://www.youtube.com/@alrightsquad/videos",
+            "channel": "alrightsquad",
+            "minSeconds": 900,
+            "show": true,
+            "size": 200,
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "Hasley India",
+            "listUrl": "https://www.youtube.com/@HasleyIndiachannel/videos",
+            "channel": "HasleyIndiachannel",
+            "minSeconds": 900,
+            "show": true,
+            "size": 200,
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "Take A Break",
+            "listUrl": "https://www.youtube.com/@TakeABreakOfficial/videos",
+            "channel": "TakeABreakOfficial",
+            "minSeconds": 900,
+            "show": true,
+            "size": 200,
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "Sony LIV",
+            "listUrl": "https://www.youtube.com/@SonyLIV/videos",
+            "channel": "SonyLIV",
+            "minSeconds": 900,
+            "show": true,
+            "size": 200,
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "STAGE Haryanvi",
+            "listUrl": "https://www.youtube.com/@HaryanviSTAGEApp/videos",
+            "channel": "HaryanviSTAGEApp",
+            "minSeconds": 900,
+            "show": true,
+            "size": 200,
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "Round2hell",
+            "listUrl": "https://www.youtube.com/@Round2hell/videos",
+            "channel": "Round2hell",
+            "minSeconds": 900,
+            "show": true,
+            "size": 200,
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "Harsh Beniwal",
+            "listUrl": "https://www.youtube.com/@TheHarshBeniwal/videos",
+            "channel": "TheHarshBeniwal",
+            "minSeconds": 900,
+            "show": true,
+            "size": 200,
+            "seriesOnly": true,
+            "web": true
+        },
+        {
+            "name": "Swagger Sharma",
+            "listUrl": "https://www.youtube.com/@SwaggerSharma/videos",
+            "channel": "SwaggerSharma",
+            "minSeconds": 900,
+            "show": true,
+            "size": 200,
+            "also": [
+                {
+                    "url": "https://www.youtube.com/@SwaggerStudioproduction/videos",
+                    "count": 100
+                }
+            ],
+            "web": true
+        },
+        {
+            "name": "VKTech Tv (Unboxing)",
+            "listUrl": "https://www.youtube.com/@vktechtv/videos",
+            "channel": "vktechtv",
+            "minSeconds": 120,
+            "show": true,
+            "web": true,
+            "bundle": "vktech_face",
+            "titleHas": "Unboxing|अनबॉक्स",
+            "bundleOnly": true
+        },
+        {
+            "name": "Ramayan (Ramanand Sagar)",
+            "listUrl": "https://www.youtube.com/playlist?list=PLFPJRCFRDARSZofcQcV6m7Pu2EAL8_1dv",
+            "minSeconds": 900,
+            "show": true,
+            "size": 100,
+            "bhakti": true
+        },
+        {
+            "name": "Shri Krishna (Ramanand Sagar)",
+            "listUrl": "https://www.youtube.com/playlist?list=PLFPJRCFRDARR9IkjkVi6O9ue5DjKiKtkI",
+            "minSeconds": 900,
+            "show": true,
+            "size": 250,
+            "bhakti": true
+        },
+        {
+            "name": "Mahabharat (B. R. Chopra)",
+            "listUrl": "https://www.youtube.com/playlist?list=PLLmp__floFFI",
+            "minSeconds": 900,
+            "show": true,
+            "bhakti": true
+        },
+        {
+            "name": "Shrimad Ramayan",
+            "listUrl": "https://www.youtube.com/playlist?list=PL6Rtnh6YJK7b5cCEqOwgIYQutwCXAZd_O",
+            "minSeconds": 900,
+            "show": true,
+            "size": 100,
+            "bhakti": true
+        },
+        {
+            "name": "Vighnaharta Ganesh",
+            "listUrl": "https://www.youtube.com/playlist?list=PLzufeTFnhupygZG_sczSJ_j7efFT1Kst_",
+            "minSeconds": 900,
+            "show": true,
+            "size": 100,
+            "bhakti": true
+        },
+        {
+            "name": "Jai Ganga Maiyaa",
+            "listUrl": "https://www.youtube.com/playlist?list=PLf9iUVBQkq7c",
+            "minSeconds": 900,
+            "show": true,
+            "size": 50,
+            "bhakti": true
+        },
+        {
+            "name": "Om Namah Shivay",
+            "listUrl": "https://www.youtube.com/playlist?list=PL5A5QJkW7MkuEgaSMSlkmc51V_jBHv6fO",
+            "minSeconds": 600,
+            "show": true,
+            "size": 40,
+            "bhakti": true
+        },
+        {
+            "name": "Buddha",
+            "listUrl": "https://www.youtube.com/playlist?list=PL8_hhbkESlWtj0M9m2pcBxV5EUHwbZDzm",
+            "channel": "ModiStudiosMedia",
+            "minSeconds": 1200,
+            "show": true,
+            "size": 100,
+            "pageOnly": true,
+            "old": true,
+            "pinned": true,
+            "titleHas": "Buddha|बुद्ध"
+        },
+        {
+            "name": "Chandramukhi",
+            "listUrl": "https://www.youtube.com/@DoordarshanNational/search?query=Chandramukhi",
+            "channel": "DoordarshanNational",
+            "minSeconds": 1200,
+            "show": true,
+            "size": 200,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Chandramukhi|चंद्रमुखी",
+            "group": "action"
+        },
+        {
+            "name": "Chandamama",
+            "listUrl": "https://www.youtube.com/playlist?list=PLqtVCj5iilH7UJbUp42ZrZhloFAq0ZrIM",
+            "channel": "DDARCHIVES",
+            "minSeconds": 1000,
+            "show": true,
+            "size": 100,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Chandamama|चंदामामा|चंदा मामा",
+            "group": "action"
+        },
+        {
+            "name": "Byomkesh Bakshi",
+            "listUrl": "https://www.youtube.com/@DoordarshanNational/search?query=Byomkesh+Bakshi",
+            "channel": "DoordarshanNational",
+            "minSeconds": 1200,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Byomkesh",
+            "group": "thriller"
+        },
+        {
+            "name": "Vikram Aur Betaal",
+            "listUrl": "https://www.youtube.com/@tilakkathayein/search?query=Vikram+Betaal",
+            "channel": "tilakkathayein",
+            "minSeconds": 1000,
+            "show": true,
+            "size": 100,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Betaal|Betal|बेताल",
+            "group": "action"
+        },
+        {
+            "name": "Alif Laila",
+            "listUrl": "https://www.youtube.com/@SagarPictures/search?query=Alif+Laila",
+            "channel": "SagarPictures",
+            "minSeconds": 1000,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Alif Laila|अलिफ़ लैला|अलिफ लैला",
+            "group": "action"
+        },
+        {
+            "name": "Akbar Birbal",
+            "listUrl": "https://www.youtube.com/@bigmagic/search?query=Akbar+Birbal",
+            "channel": "bigmagic",
+            "minSeconds": 1000,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Akbar Birbal|Birbal",
+            "group": "comedy"
+        },
+        {
+            "name": "Tenali Rama",
+            "listUrl": "https://www.youtube.com/@SonySAB/search?query=Tenali+Rama",
+            "channel": "SonySAB",
+            "minSeconds": 1000,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Tenali",
+            "group": "comedy"
+        },
+        {
+            "name": "Aladdin - Naam Toh Suna Hoga",
+            "listUrl": "https://www.youtube.com/@SonySAB/search?query=Aladdin+Naam+Toh+Suna+Hoga",
+            "channel": "SonySAB",
+            "minSeconds": 1000,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Aladdin|अलादीन",
+            "group": "action"
+        },
+        {
+            "name": "Sinhasan Battisi",
+            "listUrl": "https://www.youtube.com/@SonySAB/search?query=Betaal+Aur+Sinhasan+Battisi",
+            "channel": "SonySAB",
+            "minSeconds": 1000,
+            "show": true,
+            "size": 200,
+            "also": [
+                {
+                    "url": "https://www.youtube.com/@SonyPAL/search?query=Sinhasan+Battisi",
+                    "count": 100
+                }
+            ],
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Battisi|बत्तीसी",
+            "group": "action"
+        },
+        {
+            "name": "Dil Hai Phir Bhi Hindustani",
+            "listUrl": "https://www.youtube.com/@DoordarshanNational/search?query=Dil+Hai+Phir+Bhi+Hindustani",
+            "channel": "DoordarshanNational",
+            "minSeconds": 1000,
+            "show": true,
+            "size": 200,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Dil Hai Phir Bhi Hindustani",
+            "group": "family"
+        },
+        {
+            "name": "Karamchand",
+            "listUrl": "https://www.youtube.com/@SETIndia/search?query=Karamchand",
+            "channel": "SETIndia",
+            "minSeconds": 1200,
+            "show": true,
+            "size": 100,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Karamchand",
+            "group": "thriller"
+        },
+        {
+            "name": "Ghar Ek Mandir",
+            "listUrl": "https://www.youtube.com/@SETIndia/search?query=Ghar+Ek+Mandir",
+            "channel": "SETIndia",
+            "minSeconds": 900,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Ghar Ek Mandir",
+            "group": "family"
+        },
+        {
+            "name": "Baal Veer",
+            "listUrl": "https://www.youtube.com/@SonySAB/search?query=Baal+Veer",
+            "channel": "SonySAB",
+            "minSeconds": 1000,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Baal Veer|Baalveer|बालवीर",
+            "group": "action"
+        },
+        {
+            "name": "Aahat",
+            "listUrl": "https://www.youtube.com/@LIVHorror/search?query=Aahat",
+            "channel": "LIVHorror",
+            "minSeconds": 1200,
+            "show": true,
+            "size": 300,
+            "also": [
+                {
+                    "url": "https://www.youtube.com/@SETIndia/search?query=Aahat",
+                    "count": 300
+                }
+            ],
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Aahat|आहट",
+            "group": "horror"
+        },
+        {
+            "name": "The Zee Horror Show",
+            "listUrl": "https://www.youtube.com/@zeetv/search?query=Zee+Horror+Show",
+            "channel": "zeetv",
+            "minSeconds": 1000,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Zee Horror Show",
+            "group": "horror"
+        },
+        {
+            "name": "Fear Files",
+            "listUrl": "https://www.youtube.com/@zeetv/search?query=Fear+Files",
+            "channel": "zeetv",
+            "minSeconds": 1200,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Fear Files",
+            "group": "horror"
+        },
+        {
+            "name": "Anhonee",
+            "listUrl": "https://www.youtube.com/@zeetv/search?query=Anhonee",
+            "channel": "zeetv",
+            "minSeconds": 900,
+            "show": true,
+            "size": 200,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Anhonee",
+            "group": "horror"
+        },
+        {
+            "name": "X Zone",
+            "listUrl": "https://www.youtube.com/@zeetv/search?query=X+Zone",
+            "channel": "zeetv",
+            "minSeconds": 1200,
+            "show": true,
+            "size": 200,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "X Zone",
+            "group": "horror"
+        },
+        {
+            "name": "Woh",
+            "listUrl": "https://www.youtube.com/@zeetv/search?query=Woh+Hindi+Tv+Serial",
+            "channel": "zeetv",
+            "minSeconds": 900,
+            "show": true,
+            "size": 100,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Woh - Hindi",
+            "group": "horror"
+        },
+        {
+            "name": "Darr Sabko Lagta Hai",
+            "listUrl": "https://www.youtube.com/@andtvchannel/search?query=Darr+Sabko+Lagta+Hai",
+            "channel": "andtvchannel",
+            "minSeconds": 1200,
+            "show": true,
+            "size": 100,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Darr Sabko",
+            "group": "horror"
+        },
+        {
+            "name": "Zabaan Sambhal Ke",
+            "listUrl": "https://www.youtube.com/@shemarootv/search?query=Zabaan+Sambhal+Ke",
+            "channel": "shemarootv",
+            "minSeconds": 1000,
+            "show": true,
+            "size": 100,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Zabaan",
+            "group": "comedy"
+        },
+        {
+            "name": "Yes Boss",
+            "listUrl": "https://www.youtube.com/@SonySAB/search?query=Yes+Boss",
+            "channel": "SonySAB",
+            "minSeconds": 900,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Yes Boss",
+            "group": "comedy"
+        },
+        {
+            "name": "FIR",
+            "listUrl": "https://www.youtube.com/@SonySAB/search?query=FIR",
+            "channel": "SonySAB",
+            "minSeconds": 900,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "F.I.R|F. I. R|FIR |FIR-|एफ. आई. आर",
+            "group": "comedy"
+        },
+        {
+            "name": "Office Office",
+            "listUrl": "https://www.youtube.com/@SonySAB/search?query=Office+Office",
+            "channel": "SonySAB",
+            "minSeconds": 900,
+            "show": true,
+            "size": 100,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Office Office",
+            "group": "comedy"
+        },
+        {
+            "name": "Chidiya Ghar",
+            "listUrl": "https://www.youtube.com/@SonySAB/search?query=Chidiya+Ghar",
+            "channel": "SonySAB",
+            "minSeconds": 900,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Chidiya Ghar|चिड़िया घर",
+            "group": "comedy"
+        },
+        {
+            "name": "Lapataganj",
+            "listUrl": "https://www.youtube.com/@SonySAB/search?query=Lapataganj",
+            "channel": "SonySAB",
+            "minSeconds": 900,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Lapataganj|लापतागंज",
+            "group": "comedy"
+        },
+        {
+            "name": "Sajan Re Phir Jhoot Mat Bolo",
+            "listUrl": "https://www.youtube.com/@SonySAB/search?query=Sajan+Re+Phir+Jhoot+Mat+Bolo",
+            "channel": "SonySAB",
+            "minSeconds": 900,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Sajan Re",
+            "group": "comedy"
+        },
+        {
+            "name": "Mrs. Tendulkar",
+            "listUrl": "https://www.youtube.com/@SonySAB/search?query=Mrs+Tendulkar",
+            "channel": "SonySAB",
+            "minSeconds": 900,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Tendulkar",
+            "group": "comedy"
+        },
+        {
+            "name": "Tota Weds Maina",
+            "listUrl": "https://www.youtube.com/@SonySAB/search?query=Tota+Weds+Maina",
+            "channel": "SonySAB",
+            "minSeconds": 900,
+            "show": true,
+            "size": 100,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Tota Weds Maina",
+            "group": "comedy"
+        },
+        {
+            "name": "Amita Ka Amit",
+            "listUrl": "https://www.youtube.com/@SETIndia/search?query=Amita+Ka+Amit",
+            "channel": "SETIndia",
+            "minSeconds": 900,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Amita Ka Amit",
+            "group": "comedy"
+        },
+        {
+            "name": "Papad Pol",
+            "listUrl": "https://www.youtube.com/@SonySAB/search?query=Papad+Pol",
+            "channel": "SonySAB",
+            "minSeconds": 900,
+            "show": true,
+            "size": 100,
+            "pageOnly": true,
+            "old": true,
+            "titleHas": "Papad Pol",
+            "group": "comedy"
+        },
+        {
+            "name": "Sonic Gang Hindi Movies",
+            "listUrl": "https://www.youtube.com/@SonicGangHindiMovies/videos",
+            "channel": "SonicGangHindiMovies",
+            "minSeconds": 2400,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "kids": true,
+            "kidsMovie": true
+        },
+        {
+            "name": "Little Singham Movies",
+            "listUrl": "https://www.youtube.com/@Biganimation/videos",
+            "channel": "Biganimation",
+            "minSeconds": 2400,
+            "show": true,
+            "size": 500,
+            "pageOnly": true,
+            "kids": true,
+            "kidsMovie": true,
+            "titleHas": "Movie|मूवी"
+        },
+        {
+            "name": "Shemaroo Kids Movies",
+            "listUrl": "https://www.youtube.com/@shemarookids/videos",
+            "channel": "shemarookids",
+            "minSeconds": 2400,
+            "show": true,
+            "size": 500,
+            "pageOnly": true,
+            "kids": true,
+            "kidsMovie": true,
+            "titleHas": "Movie|मूवी"
+        },
+        {
+            "name": "Bal Ganesh",
+            "listUrl": "https://www.youtube.com/@shemaroobalganesh/videos",
+            "channel": "shemaroobalganesh",
+            "minSeconds": 2400,
+            "show": true,
+            "size": 500,
+            "pageOnly": true,
+            "kids": true,
+            "kidsMovie": true,
+            "titleHas": "Movie|मूवी"
+        },
+        {
+            "name": "Hollywood Animated (Ultra Kids Zone)",
+            "listUrl": "https://www.youtube.com/@UltraKidsZone/videos",
+            "channel": "UltraKidsZone",
+            "minSeconds": 2400,
+            "show": true,
+            "size": 500,
+            "pageOnly": true,
+            "kids": true,
+            "kidsMovie": true,
+            "titleHas": "Full Movie"
+        },
+        {
+            "name": "Ultra Kids Movies",
+            "listUrl": "https://www.youtube.com/@UltraKidsMovies/videos",
+            "channel": "UltraKidsMovies",
+            "minSeconds": 2400,
+            "show": true,
+            "size": 100,
+            "pageOnly": true,
+            "kids": true,
+            "kidsMovie": true,
+            "titleHas": "Movie"
+        },
+        {
+            "name": "Animated Movies (IOF)",
+            "listUrl": "https://www.youtube.com/@IndoOverseasFilms-Hindi/search?query=Animated",
+            "channel": "IndoOverseasFilms-Hindi",
+            "minSeconds": 2400,
+            "show": true,
+            "size": 300,
+            "pageOnly": true,
+            "kids": true,
+            "kidsMovie": true,
+            "titleHas": "Animat"
+        }
+    ],
+    "queries": [
+        {
+            "q": "hindi full movie"
+        },
+        {
+            "q": "south hindi dubbed full movie"
+        },
+        {
+            "q": "tamil full movie"
+        },
+        {
+            "q": "telugu full movie"
+        },
+        {
+            "q": "punjabi full movie"
+        },
+        {
+            "q": "bhojpuri full movie"
+        },
+        {
+            "q": "gujarati full movie"
+        },
+        {
+            "q": "marathi full movie"
+        },
+        {
+            "q": "english full movie"
+        },
+        {
+            "q": "full episode hindi serial",
+            "show": true
+        }
+    ]
+}
