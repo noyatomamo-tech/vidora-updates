@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": 15,
+    "version": 16,
     "sites": [
         {
             "name": "Shemaroo Movies",
@@ -548,6 +548,18 @@
             "kids": true
         },
         {
+            "name": "Bluey (Hindi)",
+            "url": "https://m.youtube.com/@BlueyHindi",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "My Little Pony (Hindi)",
+            "url": "https://m.youtube.com/@MyLittlePonyHindiOfficial",
+            "show": true,
+            "kids": true
+        },
+        {
             "name": "TVF",
             "url": "https://m.youtube.com/@TheViralFever",
             "show": true,
@@ -640,6 +652,24 @@
         {
             "name": "VKTech Tv (Unboxing)",
             "url": "https://m.youtube.com/@vktechtv",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "The Zoom Studios",
+            "url": "https://m.youtube.com/@thezoomstudios",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "Being Indian",
+            "url": "https://m.youtube.com/@BeingIndianchannel",
+            "show": true,
+            "web": true
+        },
+        {
+            "name": "Kuku TV",
+            "url": "https://m.youtube.com/@Kuku_TV_Hindi",
             "show": true,
             "web": true
         },
@@ -1199,6 +1229,24 @@
             "kids": true
         },
         {
+            "name": "Bluey (Hindi)",
+            "listUrl": "https://www.youtube.com/@BlueyHindi/videos",
+            "channel": "BlueyHindi",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "My Little Pony (Hindi)",
+            "listUrl": "https://www.youtube.com/@MyLittlePonyHindiOfficial/videos",
+            "channel": "MyLittlePonyHindiOfficial",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
             "name": "Cartoon Network India",
             "listUrl": "https://www.youtube.com/@cnindia/videos",
             "channel": "cnindia",
@@ -1701,6 +1749,35 @@
             "bundle": "vktech_face",
             "titleHas": "Unboxing|अनबॉक्स",
             "bundleOnly": true
+        },
+        {
+            "name": "The Zoom Studios",
+            "listUrl": "https://www.youtube.com/@thezoomstudios/videos",
+            "channel": "thezoomstudios",
+            "minSeconds": 480,
+            "show": true,
+            "size": 100,
+            "web": true,
+            "titleHas": "Episode"
+        },
+        {
+            "name": "Being Indian",
+            "listUrl": "https://www.youtube.com/@BeingIndianchannel/videos",
+            "channel": "BeingIndianchannel",
+            "minSeconds": 600,
+            "show": true,
+            "size": 100,
+            "web": true,
+            "titleHas": "Ek Extra Mile"
+        },
+        {
+            "name": "Kuku TV",
+            "listUrl": "https://www.youtube.com/@Kuku_TV_Hindi/videos",
+            "channel": "Kuku_TV_Hindi",
+            "minSeconds": 900,
+            "show": true,
+            "size": 100,
+            "web": true
         },
         {
             "name": "Ramayan (Ramanand Sagar)",
