@@ -1,7 +1,11 @@
 {
     "schema": 1,
-    "version": 19,
+    "version": 20,
     "sites": [
+        {
+            "name": "My Library",
+            "url": "https://pub-807eba294b5e4a22a03865708faf37d7.r2.dev"
+        },
         {
             "name": "Shemaroo Movies",
             "url": "https://m.youtube.com/@ShemarooMovies"
@@ -263,6 +267,11 @@
         {
             "name": "Shemaroo Comedy",
             "url": "https://m.youtube.com/@shemaroobollywoodcomedy",
+            "show": true
+        },
+        {
+            "name": "My Shows",
+            "url": "https://pub-807eba294b5e4a22a03865708faf37d7.r2.dev/#shows",
             "show": true
         },
         {
@@ -710,6 +719,13 @@
             "listUrl": "https://www.youtube.com/@ShemarooMovies/videos",
             "channel": "ShemarooMovies",
             "minSeconds": 3600
+        },
+        {
+            "name": "My Library",
+            "listUrl": "https://vidoramovieslibary.noyatomamo.workers.dev",
+            "minSeconds": 0,
+            "kind": "LIBRARY",
+            "size": 500
         },
         {
             "name": "Goldmines",
@@ -1171,6 +1187,14 @@
             "show": true,
             "size": 100,
             "group": "comedy"
+        },
+        {
+            "name": "My Shows",
+            "listUrl": "https://vidoramovieslibary.noyatomamo.workers.dev",
+            "minSeconds": 0,
+            "kind": "LIBRARY",
+            "show": true,
+            "size": 500
         },
         {
             "name": "Motu Patlu",
