@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": 18,
+    "version": 19,
     "sites": [
         {
             "name": "Shemaroo Movies",
@@ -179,12 +179,20 @@
             "url": "https://m.youtube.com/@UltraHollywoodHindi"
         },
         {
-            "name": "Shemaroo 2000s Movies",
-            "url": "https://m.youtube.com/@Shemaroo2000sMovies"
+            "name": "Adwise Movies",
+            "url": "https://m.youtube.com/@ADMDMOVIES"
         },
         {
-            "name": "Eagle Classic Movies",
-            "url": "https://m.youtube.com/@EagleClassicMovies"
+            "name": "Cinekorn Entertainment",
+            "url": "https://m.youtube.com/@CinekornEntertainment"
+        },
+        {
+            "name": "Eagle Action Movies",
+            "url": "https://m.youtube.com/@EagleActionMovies"
+        },
+        {
+            "name": "Sony Pictures Horror Adda",
+            "url": "https://m.youtube.com/@SonyPictures-Horror"
         },
         {
             "name": "Blender Studio",
@@ -999,10 +1007,11 @@
         },
         {
             "name": "Ultra Movie World",
-            "listUrl": "https://www.youtube.com/@UltraMovieWorld/videos",
+            "listUrl": "https://www.youtube.com/@UltraMovieWorld/search?query=Hindi+Dubbed+Full+Movie",
             "channel": "UltraMovieWorld",
             "minSeconds": 3600,
-            "size": 300
+            "size": 300,
+            "titleHas": "Dubbed"
         },
         {
             "name": "Ultra Hollywood Hindi",
@@ -1012,18 +1021,36 @@
             "size": 300
         },
         {
-            "name": "Shemaroo 2000s Movies",
-            "listUrl": "https://www.youtube.com/@Shemaroo2000sMovies/videos",
-            "channel": "Shemaroo2000sMovies",
+            "name": "Adwise Movies",
+            "listUrl": "https://www.youtube.com/@ADMDMOVIES/videos",
+            "channel": "ADMDMOVIES",
             "minSeconds": 3600,
-            "size": 300
+            "size": 300,
+            "titleHas": "Dubbed"
         },
         {
-            "name": "Eagle Classic Movies",
-            "listUrl": "https://www.youtube.com/@EagleClassicMovies/videos",
-            "channel": "EagleClassicMovies",
+            "name": "Cinekorn Entertainment",
+            "listUrl": "https://www.youtube.com/@CinekornEntertainment/videos",
+            "channel": "CinekornEntertainment",
             "minSeconds": 3600,
-            "size": 300
+            "size": 300,
+            "titleHas": "Dubbed"
+        },
+        {
+            "name": "Eagle Action Movies",
+            "listUrl": "https://www.youtube.com/@EagleActionMovies/videos",
+            "channel": "EagleActionMovies",
+            "minSeconds": 3600,
+            "size": 300,
+            "titleHas": "Dubbed"
+        },
+        {
+            "name": "Sony Pictures Horror Adda",
+            "listUrl": "https://www.youtube.com/@SonyPictures-Horror/videos",
+            "channel": "SonyPictures-Horror",
+            "minSeconds": 3600,
+            "size": 300,
+            "group": "horror"
         },
         {
             "name": "Blender Studio",
