@@ -1,0 +1,485 @@
+{
+    "schema": 1,
+    "version": 1,
+    "minViews": 1000000,
+    "channels": [
+        {
+            "name": "T-Series",
+            "handle": "tseries",
+            "search": true
+        },
+        {
+            "name": "Saregama",
+            "handle": "saregamamusic",
+            "search": true
+        },
+        {
+            "name": "Zee Music",
+            "handle": "zeemusiccompany",
+            "search": true
+        },
+        {
+            "name": "Sony Music India",
+            "handle": "sonymusicindia",
+            "search": true
+        },
+        {
+            "name": "Tips",
+            "handle": "tipsofficial",
+            "search": true
+        },
+        {
+            "name": "Speed Records",
+            "handle": "speedrecords",
+            "search": true
+        },
+        {
+            "name": "T-Series Haryanvi",
+            "handle": "TSeriesHaryanvi"
+        },
+        {
+            "name": "Sonotek",
+            "handle": "Sonotek"
+        },
+        {
+            "name": "Wave Music",
+            "handle": "WaveMusicBhojpuri"
+        },
+        {
+            "name": "Veena Music",
+            "handle": "VeenaMusicRajasthani"
+        },
+        {
+            "name": "Saregama Tamil",
+            "handle": "SaregamaTamil"
+        },
+        {
+            "name": "T-Series Tamil",
+            "handle": "tseriestamil"
+        },
+        {
+            "name": "Sony Music South",
+            "handle": "SonyMusicSouthVEVO"
+        },
+        {
+            "name": "Aditya Music",
+            "handle": "AdityaMusic"
+        },
+        {
+            "name": "Zee Music Marathi",
+            "handle": "ZeeMusicMarathi"
+        },
+        {
+            "name": "Ed Sheeran",
+            "handle": "EdSheeran"
+        },
+        {
+            "name": "Bruno Mars",
+            "handle": "BrunoMars"
+        },
+        {
+            "name": "Justin Bieber",
+            "handle": "justinbieber"
+        },
+        {
+            "name": "Dua Lipa",
+            "handle": "dualipa"
+        },
+        {
+            "name": "The Weeknd",
+            "handle": "theweeknd"
+        },
+        {
+            "name": "Taylor Swift",
+            "handle": "taylorswift"
+        }
+    ],
+    "rows": [
+        {
+            "key": "trending",
+            "title": "Trending songs",
+            "titleHi": "ट्रेंडिंग गाने",
+            "count": 80,
+            "searches": [
+                {
+                    "channel": "tseries",
+                    "q": ""
+                },
+                {
+                    "channel": "zeemusiccompany",
+                    "q": ""
+                },
+                {
+                    "channel": "sonymusicindia",
+                    "q": ""
+                },
+                {
+                    "channel": "saregamamusic",
+                    "q": ""
+                },
+                {
+                    "channel": "speedrecords",
+                    "q": ""
+                }
+            ]
+        },
+        {
+            "key": "hindi",
+            "title": "Hindi",
+            "group": "language",
+            "lang": "hi",
+            "titleHi": "हिंदी",
+            "searches": [
+                {
+                    "channel": "tseries",
+                    "q": "hindi songs"
+                },
+                {
+                    "channel": "zeemusiccompany",
+                    "q": "hindi songs"
+                },
+                {
+                    "channel": "sonymusicindia",
+                    "q": "hindi songs"
+                },
+                {
+                    "channel": "saregamamusic",
+                    "q": "hindi songs"
+                }
+            ]
+        },
+        {
+            "key": "punjabi",
+            "title": "Punjabi",
+            "group": "language",
+            "lang": "pa",
+            "titleHi": "पंजाबी",
+            "searches": [
+                {
+                    "channel": "speedrecords",
+                    "q": "song"
+                },
+                {
+                    "channel": "tseries",
+                    "q": "punjabi songs"
+                },
+                {
+                    "channel": "sonymusicindia",
+                    "q": "punjabi"
+                }
+            ]
+        },
+        {
+            "key": "english",
+            "title": "English",
+            "group": "language",
+            "lang": "en",
+            "titleHi": "इंग्लिश",
+            "searches": [
+                {
+                    "channel": "EdSheeran",
+                    "q": "song"
+                },
+                {
+                    "channel": "BrunoMars",
+                    "q": "song"
+                },
+                {
+                    "channel": "justinbieber",
+                    "q": "song"
+                },
+                {
+                    "channel": "dualipa",
+                    "q": "song"
+                },
+                {
+                    "channel": "theweeknd",
+                    "q": "song"
+                },
+                {
+                    "channel": "taylorswift",
+                    "q": "song"
+                }
+            ]
+        },
+        {
+            "key": "haryanvi",
+            "title": "Haryanvi",
+            "group": "language",
+            "lang": "bgc",
+            "titleHi": "हरियाणवी",
+            "searches": [
+                {
+                    "channel": "TSeriesHaryanvi",
+                    "q": "song"
+                },
+                {
+                    "channel": "Sonotek",
+                    "q": "song"
+                }
+            ]
+        },
+        {
+            "key": "bhojpuri",
+            "title": "Bhojpuri",
+            "group": "language",
+            "lang": "bho",
+            "titleHi": "भोजपुरी",
+            "searches": [
+                {
+                    "channel": "WaveMusicBhojpuri",
+                    "q": "song"
+                },
+                {
+                    "channel": "WaveMusicBhojpuri",
+                    "q": "superhit"
+                }
+            ]
+        },
+        {
+            "key": "rajasthani",
+            "title": "Rajasthani",
+            "group": "language",
+            "lang": "raj",
+            "titleHi": "राजस्थानी",
+            "searches": [
+                {
+                    "channel": "VeenaMusicRajasthani",
+                    "q": "rajasthani song"
+                },
+                {
+                    "channel": "VeenaMusicRajasthani",
+                    "q": "marwadi song"
+                },
+                {
+                    "channel": "tseries",
+                    "q": "rajasthani song"
+                }
+            ]
+        },
+        {
+            "key": "tamil",
+            "title": "Tamil",
+            "group": "language",
+            "lang": "ta",
+            "titleHi": "तमिल",
+            "searches": [
+                {
+                    "channel": "SaregamaTamil",
+                    "q": "song"
+                },
+                {
+                    "channel": "tseriestamil",
+                    "q": "song"
+                },
+                {
+                    "channel": "SonyMusicSouthVEVO",
+                    "q": "tamil"
+                }
+            ]
+        },
+        {
+            "key": "telugu",
+            "title": "Telugu",
+            "group": "language",
+            "lang": "te",
+            "titleHi": "तेलुगु",
+            "searches": [
+                {
+                    "channel": "AdityaMusic",
+                    "q": "song"
+                },
+                {
+                    "channel": "SonyMusicSouthVEVO",
+                    "q": "telugu"
+                }
+            ]
+        },
+        {
+            "key": "marathi",
+            "title": "Marathi",
+            "group": "language",
+            "lang": "mr",
+            "titleHi": "मराठी",
+            "searches": [
+                {
+                    "channel": "ZeeMusicMarathi",
+                    "q": "song"
+                }
+            ]
+        },
+        {
+            "key": "hits",
+            "title": "Superhit songs",
+            "group": "kind",
+            "lang": "hi",
+            "titleHi": "सुपरहिट गाने",
+            "searches": [
+                {
+                    "channel": "tseries",
+                    "q": "hit songs"
+                },
+                {
+                    "channel": "saregamamusic",
+                    "q": "hit songs"
+                },
+                {
+                    "channel": "zeemusiccompany",
+                    "q": "hit songs"
+                },
+                {
+                    "channel": "sonymusicindia",
+                    "q": "hit songs"
+                },
+                {
+                    "channel": "tipsofficial",
+                    "q": "hit songs"
+                }
+            ]
+        },
+        {
+            "key": "romantic",
+            "title": "Romantic",
+            "group": "kind",
+            "lang": "hi",
+            "titleHi": "रोमांटिक",
+            "searches": [
+                {
+                    "channel": "tseries",
+                    "q": "romantic songs"
+                },
+                {
+                    "channel": "saregamamusic",
+                    "q": "romantic songs"
+                },
+                {
+                    "channel": "zeemusiccompany",
+                    "q": "romantic songs"
+                }
+            ]
+        },
+        {
+            "key": "arijit",
+            "title": "Arijit Singh",
+            "group": "kind",
+            "lang": "hi",
+            "titleHi": "अरिजीत सिंह",
+            "searches": [
+                {
+                    "channel": "tseries",
+                    "q": "arijit singh"
+                },
+                {
+                    "channel": "zeemusiccompany",
+                    "q": "arijit singh"
+                },
+                {
+                    "channel": "sonymusicindia",
+                    "q": "arijit singh"
+                }
+            ]
+        },
+        {
+            "key": "party",
+            "title": "Party",
+            "group": "kind",
+            "lang": "hi",
+            "titleHi": "पार्टी",
+            "searches": [
+                {
+                    "channel": "tseries",
+                    "q": "party songs"
+                },
+                {
+                    "channel": "zeemusiccompany",
+                    "q": "party songs"
+                },
+                {
+                    "channel": "tipsofficial",
+                    "q": "party songs"
+                }
+            ]
+        },
+        {
+            "key": "sad",
+            "title": "Sad songs",
+            "group": "kind",
+            "lang": "hi",
+            "titleHi": "दर्द भरे गाने",
+            "searches": [
+                {
+                    "channel": "tseries",
+                    "q": "sad songs"
+                },
+                {
+                    "channel": "zeemusiccompany",
+                    "q": "sad songs"
+                },
+                {
+                    "channel": "saregamamusic",
+                    "q": "sad songs"
+                }
+            ]
+        },
+        {
+            "key": "nineties",
+            "title": "90s hits",
+            "group": "kind",
+            "lang": "hi",
+            "titleHi": "90 के दशक के हिट",
+            "searches": [
+                {
+                    "channel": "tseries",
+                    "q": "90s songs"
+                },
+                {
+                    "channel": "sonymusicindia",
+                    "q": "90s"
+                },
+                {
+                    "channel": "tipsofficial",
+                    "q": "90s songs"
+                }
+            ]
+        },
+        {
+            "key": "old",
+            "title": "Old is gold",
+            "group": "kind",
+            "lang": "hi",
+            "titleHi": "पुराने सदाबहार",
+            "searches": [
+                {
+                    "channel": "saregamamusic",
+                    "q": "lata mangeshkar"
+                },
+                {
+                    "channel": "saregamamusic",
+                    "q": "kishore kumar"
+                },
+                {
+                    "channel": "saregamamusic",
+                    "q": "old songs"
+                }
+            ]
+        },
+        {
+            "key": "bhakti",
+            "title": "Bhakti",
+            "group": "kind",
+            "lang": "hi",
+            "titleHi": "भक्ति",
+            "searches": [
+                {
+                    "channel": "tseries",
+                    "q": "bhajan"
+                },
+                {
+                    "channel": "saregamamusic",
+                    "q": "bhajan"
+                }
+            ]
+        }
+    ],
+    "hide": []
+}
