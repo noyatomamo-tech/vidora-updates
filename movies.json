@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": 17,
+    "version": 18,
     "sites": [
         {
             "name": "Shemaroo Movies",
@@ -185,18 +185,6 @@
         {
             "name": "Eagle Classic Movies",
             "url": "https://m.youtube.com/@EagleClassicMovies"
-        },
-        {
-            "name": "Grjngo Western Movies",
-            "url": "https://m.youtube.com/@GrjngoWesternMovies"
-        },
-        {
-            "name": "Boxoffice Full Movies",
-            "url": "https://m.youtube.com/@Boxoffice-Full-Movies"
-        },
-        {
-            "name": "Bigtime Free Movies",
-            "url": "https://m.youtube.com/@BigtimeFreeMovies"
         },
         {
             "name": "Blender Studio",
@@ -1036,30 +1024,6 @@
             "channel": "EagleClassicMovies",
             "minSeconds": 3600,
             "size": 300
-        },
-        {
-            "name": "Grjngo Western Movies",
-            "listUrl": "https://www.youtube.com/@GrjngoWesternMovies/videos",
-            "channel": "GrjngoWesternMovies",
-            "minSeconds": 3600,
-            "size": 300,
-            "lang": "en"
-        },
-        {
-            "name": "Boxoffice Full Movies",
-            "listUrl": "https://www.youtube.com/@Boxoffice-Full-Movies/videos",
-            "channel": "Boxoffice-Full-Movies",
-            "minSeconds": 3600,
-            "size": 300,
-            "lang": "en"
-        },
-        {
-            "name": "Bigtime Free Movies",
-            "listUrl": "https://www.youtube.com/@BigtimeFreeMovies/videos",
-            "channel": "BigtimeFreeMovies",
-            "minSeconds": 3600,
-            "size": 300,
-            "lang": "en"
         },
         {
             "name": "Blender Studio",
