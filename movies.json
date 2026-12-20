@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": 14,
+    "version": 15,
     "sites": [
         {
             "name": "Shemaroo Movies",
@@ -163,6 +163,14 @@
             "url": "https://m.youtube.com/@nationalfilmarchiveofindia3772"
         },
         {
+            "name": "Ultra Filmy",
+            "url": "https://m.youtube.com/@ultrafilmy"
+        },
+        {
+            "name": "Lionsgate Play Hindi",
+            "url": "https://m.youtube.com/@LionsgatePlayHindi"
+        },
+        {
             "name": "Blender Studio",
             "url": "https://m.youtube.com/@BlenderStudio"
         },
@@ -221,6 +229,16 @@
         {
             "name": "Shemaroo TV",
             "url": "https://m.youtube.com/@shemarootv",
+            "show": true
+        },
+        {
+            "name": "LIV Crime",
+            "url": "https://m.youtube.com/@LIVCrime",
+            "show": true
+        },
+        {
+            "name": "Shemaroo Comedy",
+            "url": "https://m.youtube.com/@shemaroobollywoodcomedy",
             "show": true
         },
         {
@@ -490,6 +508,42 @@
         {
             "name": "Mr Bean",
             "url": "https://m.youtube.com/@MrBean",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Krishna, Balram & Chhota Bheem",
+            "url": "https://m.youtube.com/@krishnathegreat",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "We Bare Bears (Hindi)",
+            "url": "https://m.youtube.com/@WeBareBearsHindi",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Transformers (Hindi)",
+            "url": "https://m.youtube.com/@TransformersHindiOfficial",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "The Daltons (Hindi)",
+            "url": "https://m.youtube.com/@TheDaltons_Hindi",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "Discovery Kids India",
+            "url": "https://m.youtube.com/@DiscoveryKidsIN",
+            "show": true,
+            "kids": true
+        },
+        {
+            "name": "AumSum Time",
+            "url": "https://m.youtube.com/@AumSum",
             "show": true,
             "kids": true
         },
@@ -884,6 +938,20 @@
             "size": 300
         },
         {
+            "name": "Ultra Filmy",
+            "listUrl": "https://www.youtube.com/@ultrafilmy/videos",
+            "channel": "ultrafilmy",
+            "minSeconds": 3600,
+            "size": 300
+        },
+        {
+            "name": "Lionsgate Play Hindi",
+            "listUrl": "https://www.youtube.com/@LionsgatePlayHindi/videos",
+            "channel": "LionsgatePlayHindi",
+            "minSeconds": 3600,
+            "size": 100
+        },
+        {
             "name": "Blender Studio",
             "listUrl": "https://www.youtube.com/playlist?list=PLav47HAVZMjnTFVZL-aImCQIC0uLZtNCz",
             "minSeconds": 140,
@@ -987,6 +1055,23 @@
             "size": 100
         },
         {
+            "name": "LIV Crime",
+            "listUrl": "https://www.youtube.com/@LIVCrime/videos",
+            "channel": "LIVCrime",
+            "minSeconds": 900,
+            "show": true,
+            "size": 100
+        },
+        {
+            "name": "Shemaroo Comedy",
+            "listUrl": "https://www.youtube.com/@shemaroobollywoodcomedy/videos",
+            "channel": "shemaroobollywoodcomedy",
+            "minSeconds": 900,
+            "show": true,
+            "size": 100,
+            "group": "comedy"
+        },
+        {
             "name": "Motu Patlu",
             "listUrl": "https://www.youtube.com/@MotuPatluTV/videos",
             "channel": "MotuPatluTV",
@@ -1056,6 +1141,61 @@
             "channel": "MrBean",
             "minSeconds": 300,
             "show": true,
+            "kids": true
+        },
+        {
+            "name": "Krishna, Balram & Chhota Bheem",
+            "listUrl": "https://www.youtube.com/@krishnathegreat/videos",
+            "channel": "krishnathegreat",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "We Bare Bears (Hindi)",
+            "listUrl": "https://www.youtube.com/@WeBareBearsHindi/videos",
+            "channel": "WeBareBearsHindi",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Transformers (Hindi)",
+            "listUrl": "https://www.youtube.com/@TransformersHindiOfficial/videos",
+            "channel": "TransformersHindiOfficial",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "The Daltons (Hindi)",
+            "listUrl": "https://www.youtube.com/@TheDaltons_Hindi/videos",
+            "channel": "TheDaltons_Hindi",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "Discovery Kids India",
+            "listUrl": "https://www.youtube.com/@DiscoveryKidsIN/videos",
+            "channel": "DiscoveryKidsIN",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "kids": true
+        },
+        {
+            "name": "AumSum Time",
+            "listUrl": "https://www.youtube.com/@AumSum/videos",
+            "channel": "AumSum",
+            "minSeconds": 300,
+            "show": true,
+            "size": 100,
+            "lang": "en",
             "kids": true
         },
         {
