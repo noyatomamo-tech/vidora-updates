@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": 16,
+    "version": 17,
     "sites": [
         {
             "name": "Shemaroo Movies",
@@ -169,6 +169,34 @@
         {
             "name": "Lionsgate Play Hindi",
             "url": "https://m.youtube.com/@LionsgatePlayHindi"
+        },
+        {
+            "name": "Ultra Movie World",
+            "url": "https://m.youtube.com/@UltraMovieWorld"
+        },
+        {
+            "name": "Ultra Hollywood Hindi",
+            "url": "https://m.youtube.com/@UltraHollywoodHindi"
+        },
+        {
+            "name": "Shemaroo 2000s Movies",
+            "url": "https://m.youtube.com/@Shemaroo2000sMovies"
+        },
+        {
+            "name": "Eagle Classic Movies",
+            "url": "https://m.youtube.com/@EagleClassicMovies"
+        },
+        {
+            "name": "Grjngo Western Movies",
+            "url": "https://m.youtube.com/@GrjngoWesternMovies"
+        },
+        {
+            "name": "Boxoffice Full Movies",
+            "url": "https://m.youtube.com/@Boxoffice-Full-Movies"
+        },
+        {
+            "name": "Bigtime Free Movies",
+            "url": "https://m.youtube.com/@BigtimeFreeMovies"
         },
         {
             "name": "Blender Studio",
@@ -980,6 +1008,58 @@
             "channel": "LionsgatePlayHindi",
             "minSeconds": 3600,
             "size": 100
+        },
+        {
+            "name": "Ultra Movie World",
+            "listUrl": "https://www.youtube.com/@UltraMovieWorld/videos",
+            "channel": "UltraMovieWorld",
+            "minSeconds": 3600,
+            "size": 300
+        },
+        {
+            "name": "Ultra Hollywood Hindi",
+            "listUrl": "https://www.youtube.com/@UltraHollywoodHindi/videos",
+            "channel": "UltraHollywoodHindi",
+            "minSeconds": 3600,
+            "size": 300
+        },
+        {
+            "name": "Shemaroo 2000s Movies",
+            "listUrl": "https://www.youtube.com/@Shemaroo2000sMovies/videos",
+            "channel": "Shemaroo2000sMovies",
+            "minSeconds": 3600,
+            "size": 300
+        },
+        {
+            "name": "Eagle Classic Movies",
+            "listUrl": "https://www.youtube.com/@EagleClassicMovies/videos",
+            "channel": "EagleClassicMovies",
+            "minSeconds": 3600,
+            "size": 300
+        },
+        {
+            "name": "Grjngo Western Movies",
+            "listUrl": "https://www.youtube.com/@GrjngoWesternMovies/videos",
+            "channel": "GrjngoWesternMovies",
+            "minSeconds": 3600,
+            "size": 300,
+            "lang": "en"
+        },
+        {
+            "name": "Boxoffice Full Movies",
+            "listUrl": "https://www.youtube.com/@Boxoffice-Full-Movies/videos",
+            "channel": "Boxoffice-Full-Movies",
+            "minSeconds": 3600,
+            "size": 300,
+            "lang": "en"
+        },
+        {
+            "name": "Bigtime Free Movies",
+            "listUrl": "https://www.youtube.com/@BigtimeFreeMovies/videos",
+            "channel": "BigtimeFreeMovies",
+            "minSeconds": 3600,
+            "size": 300,
+            "lang": "en"
         },
         {
             "name": "Blender Studio",
