@@ -1,9 +1,9 @@
 {
     "schema": 1,
-    "version": 20,
+    "version": 21,
     "sites": [
         {
-            "name": "My Library",
+            "name": "Vidora Special Movies",
             "url": "https://pub-807eba294b5e4a22a03865708faf37d7.r2.dev"
         },
         {
@@ -270,7 +270,7 @@
             "show": true
         },
         {
-            "name": "My Shows",
+            "name": "Vidora Special Shows",
             "url": "https://pub-807eba294b5e4a22a03865708faf37d7.r2.dev/#shows",
             "show": true
         },
@@ -721,7 +721,7 @@
             "minSeconds": 3600
         },
         {
-            "name": "My Library",
+            "name": "Vidora Special Movies",
             "listUrl": "https://vidoramovieslibary.noyatomamo.workers.dev",
             "minSeconds": 0,
             "kind": "LIBRARY",
@@ -1189,7 +1189,7 @@
             "group": "comedy"
         },
         {
-            "name": "My Shows",
+            "name": "Vidora Special Shows",
             "listUrl": "https://vidoramovieslibary.noyatomamo.workers.dev",
             "minSeconds": 0,
             "kind": "LIBRARY",
